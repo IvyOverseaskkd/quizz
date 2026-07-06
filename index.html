@@ -1,798 +1,2135 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
 <meta name="theme-color" content="#0B8B44">
-<title>Ivy Student Challenge</title>
+
+<title>Ivy Student Challenge | Ivy Overseas</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
+
 :root{
-  --ivy-green:#0B8B44;
-  --ivy-dark:#066532;
-  --ivy-orange:#F28C00;
-  --white:#ffffff;
-  --text:#1f2937;
-  --muted:#6b7280;
-  --bg:#f6faf7;
-  --shadow:0 20px 50px rgba(0,0,0,.08);
+
+--green:#0B8B44;
+--green-dark:#056232;
+--orange:#F28C00;
+--orange-dark:#ff9d00;
+
+--bg:#f7faf8;
+--text:#24323d;
+--muted:#6b7280;
+
+--white:#ffffff;
+
+--shadow:0 15px 45px rgba(0,0,0,.08);
+
 }
 
 *{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-  font-family:'Inter',sans-serif;
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
 }
 
 html{
-  scroll-behavior:smooth;
+scroll-behavior:smooth;
 }
 
 body{
-  background:var(--bg);
-  color:var(--text);
-  overflow-x:hidden;
+background:var(--bg);
+color:var(--text);
+overflow-x:hidden;
+}
+
+img{
+max-width:100%;
+display:block;
 }
 
 .container{
-  width:min(1200px,92%);
-  margin:auto;
+width:min(1180px,92%);
+margin:auto;
 }
 
-/* ---------- NAVBAR ---------- */
+button{
+cursor:pointer;
+transition:.35s;
+}
+
+button:hover{
+transform:translateY(-2px);
+}
+
+/*====================
+NAVBAR
+=====================*/
+
 .navbar{
-  position:sticky;
-  top:0;
-  z-index:999;
-  background:rgba(255,255,255,0.92);
-  backdrop-filter:blur(18px);
-  border-bottom:1px solid rgba(0,0,0,.06);
+
+position:sticky;
+top:0;
+z-index:999;
+
+background:rgba(255,255,255,.92);
+
+backdrop-filter:blur(18px);
+
+border-bottom:1px solid rgba(0,0,0,.05);
+
 }
 
 .nav-inner{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  padding:16px 0;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:18px 0;
+
 }
 
-.logo-wrap{
-  display:flex;
-  align-items:center;
-  gap:14px;
+.logo{
+
+display:flex;
+align-items:center;
+gap:15px;
+
 }
 
 .logo-box{
-  width:70px;
-  height:70px;
-  border-radius:18px;
-  background:white;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  box-shadow:0 10px 25px rgba(11,139,68,.18);
-  overflow:hidden;
+
+width:72px;
+height:72px;
+
+border-radius:18px;
+
+background:white;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+box-shadow:0 10px 25px rgba(11,139,68,.15);
+
 }
 
-/* Replace with actual logo later */
 .logo-box img{
-  width:90%;
-  height:90%;
-  object-fit:contain;
+
+width:92%;
+height:92%;
+object-fit:contain;
+
 }
 
-.brand-title{
-  font-size:20px;
-  font-weight:800;
+.brand h2{
+
+font-size:21px;
+font-weight:800;
+
 }
 
-.brand-sub{
-  font-size:13px;
-  color:var(--muted);
+.brand p{
+
+font-size:13px;
+color:var(--muted);
+
 }
 
 .nav-btn{
-  border:none;
-  padding:14px 22px;
-  border-radius:14px;
-  background:linear-gradient(135deg,var(--ivy-green),var(--ivy-orange));
-  color:white;
-  font-weight:700;
-  cursor:pointer;
+
+background:linear-gradient(135deg,var(--green),var(--orange));
+
+color:white;
+
+padding:14px 24px;
+
+border:none;
+
+border-radius:14px;
+
+font-size:15px;
+font-weight:700;
+
 }
 
-/* ---------- HERO ---------- */
+/*====================
+HERO
+=====================*/
+
 .hero{
-  padding:70px 0 50px;
-  background:
-  radial-gradient(circle at top right,#ffe1b2 0%,transparent 30%),
-  radial-gradient(circle at top left,#d8ffe7 0%,transparent 35%);
+
+padding:70px 0;
+
+background:
+
+radial-gradient(circle at top right,#ffe4bf 0%,transparent 35%),
+
+radial-gradient(circle at top left,#d8ffe9 0%,transparent 40%);
+
 }
 
 .hero-grid{
-  display:grid;
-  grid-template-columns:1.2fr .8fr;
-  gap:50px;
-  align-items:center;
+
+display:grid;
+
+grid-template-columns:1.2fr .8fr;
+
+gap:60px;
+
+align-items:center;
+
 }
 
 .badge{
-  display:inline-block;
-  padding:12px 18px;
-  border-radius:999px;
-  background:#ecfdf3;
-  color:var(--ivy-green);
-  font-weight:700;
-  margin-bottom:18px;
+
+display:inline-flex;
+align-items:center;
+gap:10px;
+
+padding:12px 18px;
+
+background:#ebfff2;
+
+color:var(--green);
+
+border-radius:50px;
+
+font-weight:700;
+
+margin-bottom:25px;
+
 }
 
 .hero h1{
-  font-size:64px;
-  line-height:1.05;
-  font-weight:800;
-  margin-bottom:20px;
+
+font-size:64px;
+
+font-weight:800;
+
+line-height:1.08;
+
+margin-bottom:22px;
+
 }
 
-.highlight{
-  color:var(--ivy-orange);
+.hero h1 span{
+
+color:var(--orange);
+
 }
 
 .hero p{
-  font-size:20px;
-  line-height:1.8;
-  color:var(--muted);
-  margin-bottom:28px;
+
+font-size:20px;
+
+line-height:1.8;
+
+color:var(--muted);
+
+margin-bottom:35px;
+
 }
 
-.hero-cta{
-  display:flex;
-  gap:15px;
-  flex-wrap:wrap;
+.hero-buttons{
+
+display:flex;
+gap:18px;
+flex-wrap:wrap;
+
 }
 
-.primary-btn{
-  border:none;
-  padding:18px 28px;
-  border-radius:16px;
-  background:linear-gradient(135deg,var(--ivy-green),var(--ivy-orange));
-  color:white;
-  font-weight:700;
-  cursor:pointer;
-  box-shadow:0 12px 28px rgba(11,139,68,.22);
+.primary{
+
+background:linear-gradient(135deg,var(--green),var(--orange));
+
+color:white;
+
+padding:18px 28px;
+
+border:none;
+
+border-radius:18px;
+
+font-size:16px;
+
+font-weight:700;
+
+box-shadow:0 15px 35px rgba(11,139,68,.22);
+
 }
 
-.secondary-btn{
-  border:none;
-  padding:18px 28px;
-  border-radius:16px;
-  background:white;
-  font-weight:700;
-  cursor:pointer;
-  box-shadow:0 8px 20px rgba(0,0,0,.06);
+.secondary{
+
+background:white;
+
+padding:18px 28px;
+
+border:none;
+
+border-radius:18px;
+
+font-size:16px;
+
+font-weight:700;
+
+box-shadow:var(--shadow);
+
 }
+
+/*====================
+RIGHT CARD
+=====================*/
 
 .hero-card{
-  background:white;
-  padding:32px;
-  border-radius:28px;
-  box-shadow:var(--shadow);
-}
 
-.reward-header{
-  font-size:22px;
-  font-weight:800;
-  margin-bottom:20px;
-}
-/* ==========================
-   STUDY DESTINATIONS
-========================== */
+background:white;
 
-.destination-grid{
-    margin-top:45px;
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-    gap:24px;
-}
+border-radius:30px;
 
-.destination-card{
-    background:#fff;
-    border-radius:24px;
-    padding:35px 25px;
-    text-align:center;
-    box-shadow:0 15px 40px rgba(0,0,0,.08);
-    transition:.35s ease;
-    cursor:pointer;
-    border:2px solid transparent;
-}
+padding:35px;
 
-.destination-card:hover{
-    transform:translateY(-8px);
-    border-color:var(--ivy-green);
-    box-shadow:0 20px 45px rgba(11,139,68,.15);
-}
-
-.destination-flag{
-    font-size:60px;
-    margin-bottom:18px;
-}
-
-.destination-card h3{
-    font-size:24px;
-    font-weight:700;
-    color:var(--ivy-dark);
-    margin-bottom:10px;
-}
-
-.destination-card p{
-    color:var(--muted);
-    line-height:1.6;
-    font-size:15px;
-}
-
-/* Mobile */
-
-@media(max-width:768px){
-
-.destination-grid{
-grid-template-columns:repeat(2,1fr);
-gap:16px;
-}
-
-.destination-card{
-padding:24px 15px;
-}
-
-.destination-flag{
-font-size:46px;
-}
-
-.destination-card h3{
-font-size:18px;
-}
-
-.destination-card p{
-font-size:13px;
-}
+box-shadow:var(--shadow);
 
 }
+
+.hero-card h3{
+
+font-size:28px;
+
+margin-bottom:20px;
+
+}
+
 .reward-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:14px;
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:15px;
+
 }
 
 .reward{
-  background:#f8fafc;
-  border-radius:18px;
-  padding:18px;
-  text-align:center;
+
+background:#f7faf8;
+
+padding:20px;
+
+border-radius:20px;
+
+text-align:center;
+
 }
 
-.reward h3{
-  font-size:30px;
-  margin-bottom:8px;
+.reward h2{
+
+font-size:34px;
+
+margin-bottom:10px;
+
 }
 
 .reward p{
-  font-size:13px;
-  color:var(--muted);
+
+font-size:13px;
+
+color:var(--muted);
+
 }
 
-/* ---------- UTIL ---------- */
+/*====================
+COUNTRIES
+=====================*/
+
+.country-strip{
+
+padding:45px 0;
+
+}
+
+.country-row{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:35px;
+
+flex-wrap:wrap;
+
+}
+
+.country{
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+gap:10px;
+
+transition:.35s;
+
+}
+
+.country:hover{
+
+transform:translateY(-5px);
+
+}
+
+.country .flag{
+
+font-size:58px;
+
+}
+
+.country span{
+
+font-size:17px;
+
+font-weight:700;
+
+color:var(--green-dark);
+
+}
+
+/*====================
+STATS
+=====================*/
+
+.stats{
+
+padding:50px 0;
+
+}
+
+.stats-grid{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:20px;
+
+}
+
+.stat{
+
+background:white;
+
+padding:35px;
+
+text-align:center;
+
+border-radius:22px;
+
+box-shadow:var(--shadow);
+
+}
+
+.stat h2{
+
+font-size:42px;
+
+color:var(--green);
+
+margin-bottom:10px;
+
+}
+
+.stat p{
+
+color:var(--muted);
+
+}
+
+/*====================
+SECTION
+=====================*/
+
 .section-title{
-  text-align:center;
-  font-size:42px;
-  font-weight:800;
-  margin-bottom:16px;
+
+font-size:44px;
+
+font-weight:800;
+
+text-align:center;
+
+margin-bottom:15px;
+
 }
 
 .section-sub{
-  text-align:center;
-  color:var(--muted);
-  max-width:700px;
-  margin:auto;
-  line-height:1.8;
+
+max-width:700px;
+
+margin:auto;
+
+text-align:center;
+
+line-height:1.8;
+
+color:var(--muted);
+
+}
+
+/*====================
+RESPONSIVE
+=====================*/
+
+@media(max-width:992px){
+
+.hero-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.stats-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.hero h1{
+
+font-size:46px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.navbar{
+
+position:relative;
+
+}
+
+.nav-btn{
+
+display:none;
+
+}
+
+.logo-box{
+
+width:56px;
+height:56px;
+
+}
+
+.brand h2{
+
+font-size:17px;
+
+}
+
+.brand p{
+
+font-size:11px;
+
+}
+
+.hero{
+
+padding:40px 0;
+
+}
+
+.hero h1{
+
+font-size:34px;
+
+}
+
+.hero p{
+
+font-size:15px;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+}
+
+.primary,
+.secondary{
+
+width:100%;
+
+}
+
+.reward-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.country-row{
+
+gap:25px;
+
+}
+
+.country .flag{
+
+font-size:42px;
+
+}
+
+.country span{
+
+font-size:14px;
+
+}
+
+.stats-grid{
+
+grid-template-columns:1fr 1fr;
+
+}
+
+.stat{
+
+padding:25px;
+
+}
+
+.section-title{
+
+font-size:30px;
+
+}
+
+.section-sub{
+
+font-size:14px;
+
+}
+
 }
 
 </style>
+
 </head>
+
 <body>
 
 <!-- NAVBAR -->
+
 <nav class="navbar">
-  <div class="container nav-inner">
-    <div class="logo-wrap">
-      <div class="logo-box">
-        <!-- Replace with your Ivy logo -->
-        <img src="https://www.ivyoverseas.com/newimg/ivy-overseas-logo.png" alt="Ivy Overseas Logo">
-      </div>
-      <div>
-        <div class="brand-title">Ivy Overseas</div>
-        <div class="brand-sub">Student Challenge 2026</div>
-      </div>
-    </div>
 
-    <button class="nav-btn" onclick="scrollToForm()">Join Challenge</button>
-  </div>
+<div class="container nav-inner">
+
+<div class="logo">
+
+<div class="logo-box">
+
+<img src="https://www.ivyoverseas.com/newimg/ivy-overseas-logo.png">
+
+</div>
+
+<div class="brand">
+
+<h2>Ivy Overseas</h2>
+
+<p>Student Challenge 2026</p>
+
+</div>
+
+</div>
+
+<button class="nav-btn" onclick="scrollToForm()">
+
+Join Challenge
+
+</button>
+
+</div>
+
 </nav>
-  <!-- STUDY DESTINATIONS -->
-<section style="padding:60px 0;background:#f9fcfa;">
-  <div class="container">
-
-    <h2 class="section-title">Explore Top Study Destinations</h2>
-
-    <p class="section-sub">
-      Choose from the world's most preferred study destinations and discover exciting opportunities for your future.
-    </p>
-
-    <div class="destination-grid">
-
-      <div class="destination-card">
-        <div class="destination-flag">🇦🇺</div>
-        <h3>Australia</h3>
-        <p>High Employability & PR Opportunities</p>
-      </div>
-
-      <div class="destination-card">
-        <div class="destination-flag">🇺🇸</div>
-        <h3>America</h3>
-        <p>Top Universities & Innovation</p>
-      </div>
-
-      <div class="destination-card">
-        <div class="destination-flag">🇪🇺</div>
-        <h3>Europe</h3>
-        <p>Affordable Tuition & Scholarships</p>
-      </div>
-
-      <div class="destination-card">
-        <div class="destination-flag">🌏</div>
-        <h3>Asia</h3>
-        <p>Growing Global Career Opportunities</p>
-      </div>
-
-    </div>
-
-  </div>
-</section>
 
 <!-- HERO -->
+
 <section class="hero">
-  <div class="container hero-grid">
 
-    <div>
-      <span class="badge">🎯 Exclusive Student Challenge</span>
+<div class="container hero-grid">
 
-      <h1>
-        Challenge.<br>
-        Compete.<br>
-        <span class="highlight">Win Big.</span>
-      </h1>
+<div>
 
-      <p>
-        Think you paid attention during today’s session?  
-        Join our exclusive challenge, compete with your peers, and win exciting rewards while unlocking global opportunities.
-      </p>
+<div class="badge">
 
-      <div class="hero-cta">
-        <button class="primary-btn" onclick="scrollToForm()">
-          Unlock Challenge Access
-        </button>
+🎯 Exclusive Student Challenge
 
-        <button class="secondary-btn">
-          Top 3 Winners 🎁
-        </button>
-      </div>
-    </div>
+</div>
 
-    <div class="hero-card">
-      <div class="reward-header">🏆 Rewards</div>
+<h1>
 
-      <div class="reward-grid">
-        <div class="reward">
-          <h3>🥇</h3>
-          <p>Premium Reward</p>
-        </div>
+Challenge.<br>
 
-        <div class="reward">
-          <h3>🥈</h3>
-          <p>Runner Up</p>
-        </div>
+Compete.<br>
 
-        <div class="reward">
-          <h3>🥉</h3>
-          <p>Surprise Gift</p>
-        </div>
-      </div>
-    </div>
+<span>Win Big.</span>
 
-  </div>
+</h1>
+
+<p>
+
+Think you paid attention during today's session?
+
+Unlock the exclusive student challenge, compete with your friends and stand a chance to win exciting prizes.
+
+</p>
+
+<div class="hero-buttons">
+
+<button class="primary" onclick="scrollToForm()">
+
+Unlock Challenge
+
+</button>
+
+<button class="secondary">
+
+🏆 Top 3 Winners
+
+</button>
+
+</div>
+
+</div>
+
+<div class="hero-card">
+
+<h3>Rewards</h3>
+
+<div class="reward-grid">
+
+<div class="reward">
+
+<h2>🥇</h2>
+
+<p>Winner</p>
+
+</div>
+
+<div class="reward">
+
+<h2>🥈</h2>
+
+<p>Runner Up</p>
+
+</div>
+
+<div class="reward">
+
+<h2>🥉</h2>
+
+<p>Surprise Gift</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- COUNTRY STRIP -->
+
+<section class="country-strip">
+
+<div class="container">
+
+<div class="country-row">
+
+<div class="country">
+
+<div class="flag">🇦🇺</div>
+
+<span>Australia</span>
+
+</div>
+
+<div class="country">
+
+<div class="flag">🇺🇸</div>
+
+<span>America</span>
+
+</div>
+
+<div class="country">
+
+<div class="flag">🇪🇺</div>
+
+<span>Europe</span>
+
+</div>
+
+<div class="country">
+
+<div class="flag">🌏</div>
+
+<span>Asia</span>
+
+</div>
+
+</div>
+
+</div>
+
 </section>
 
 <!-- STATS -->
-<section style="padding:60px 0;">
-  <div class="container">
-    <div style="
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-      gap:20px;
-    ">
-      <div class="hero-card" style="text-align:center;padding:28px;">
-        <h2 style="color:var(--ivy-green);font-size:40px;">5000+</h2>
-        <p>Students Guided</p>
-      </div>
 
-      <div class="hero-card" style="text-align:center;padding:28px;">
-        <h2 style="color:var(--ivy-green);font-size:40px;">15+</h2>
-        <p>Countries</p>
-      </div>
+<section class="stats">
 
-      <div class="hero-card" style="text-align:center;padding:28px;">
-        <h2 style="color:var(--ivy-green);font-size:40px;">18+</h2>
-        <p>Years Legacy</p>
-      </div>
+<div class="container">
 
-      <div class="hero-card" style="text-align:center;padding:28px;">
-        <h2 style="color:var(--ivy-green);font-size:40px;">95%</h2>
-        <p>Success Assistance</p>
-      </div>
-    </div>
-  </div>
-</section>
+<div class="stats-grid">
 
-<!-- BENEFITS -->
-<section style="padding:50px 0;">
-  <div class="container">
-    <h2 class="section-title">Why Participate?</h2>
-    <p class="section-sub">
-      More than a challenge — it’s a chance to compete, learn, and unlock opportunities.
-    </p>
+<div class="stat">
 
-    <div style="
-      margin-top:40px;
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-      gap:22px;
-    ">
-      <div class="hero-card">
-        <h3>🎁 Win Rewards</h3>
-        <p style="margin-top:12px;color:var(--muted)">Top performers win exciting prizes.</p>
-      </div>
+<h2>22,500+</h2>
 
-      <div class="hero-card">
-        <h3>🧠 Challenge Yourself</h3>
-        <p style="margin-top:12px;color:var(--muted)">Compete with fellow students.</p>
-      </div>
+<p>Success Stories</p>
 
-      <div class="hero-card">
-        <h3>🌍 Explore Abroad</h3>
-        <p style="margin-top:12px;color:var(--muted)">Discover global education pathways.</p>
-      </div>
-
-      <div class="hero-card">
-        <h3>🚀 Exclusive Access</h3>
-        <p style="margin-top:12px;color:var(--muted)">Unlock special Ivy opportunities.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FORM -->
-<section id="formSection" style="padding:70px 0 100px;">
-  <div class="container">
-
-    <h2 class="section-title">Unlock Challenge Access</h2>
-    <p class="section-sub">
-      Only today’s participants are eligible to enter.
-    </p>
-
-    <div style="
-      max-width:720px;
-      margin:40px auto 0;
-      background:white;
-      border-radius:30px;
-      padding:40px;
-      box-shadow:var(--shadow);
-    ">
-
-      <div style="
-        background:#fff8e8;
-        color:#a16207;
-        padding:18px;
-        border-radius:16px;
-        margin-bottom:24px;
-        font-weight:600;
-      ">
-        🔥 Limited entries — Registration closes soon
-      </div>
-
-      <form id="leadForm">
-        <input class="field" type="text" placeholder="Full Name" required>
-        <input class="field" type="tel" placeholder="Phone Number" required>
-        <input class="field" type="email" placeholder="Email Address" required>
-        <input class="field" type="text" placeholder="College Name" required>
-        <input class="field" type="text" placeholder="Course" required>
-
-        <select class="field" required>
-          <option value="">Select Year</option>
-          <option>1st Year</option>
-          <option>2nd Year</option>
-          <option>3rd Year</option>
-          <option>Final Year</option>
-          <option>Passout</option>
-        </select>
-
-        <input class="field" type="text" placeholder="City" required>
-
-        <button class="primary-btn" style="width:100%;margin-top:20px;">
-          Start Challenge 🚀
-        </button>
-      </form>
-
-    </div>
-  </div>
-</section>
-
-<!-- SUCCESS MODAL -->
-<div id="successModal" class="modal">
-  <div class="modal-card">
-    <div class="loader"></div>
-    <h2>Registration Successful 🎉</h2>
-    <p>
-      Your challenge access is unlocked.<br>
-      Redirecting you to the challenge...
-    </p>
-  </div>
 </div>
 
+<div class="stat">
+
+<h2>15+</h2>
+
+<p>Countries</p>
+
+</div>
+
+<div class="stat">
+
+<h2>Since 2011</h2>
+
+<p>Trusted Legacy</p>
+
+</div>
+
+<div class="stat">
+
+<h2>100%</h2>
+
+<p>Free Participation</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+  <!-- WHY PARTICIPATE -->
+
+<section style="padding:80px 0;background:white;">
+
+<div class="container">
+
+<h2 class="section-title">
+Why Participate?
+</h2>
+
+<p class="section-sub">
+A fun challenge designed to test your knowledge, keep you engaged and give you a chance to win exciting rewards.
+</p>
+
+<div class="benefits-grid">
+
+<div class="benefit-card">
+
+<div class="icon">🎯</div>
+
+<h3>Quick Challenge</h3>
+
+<p>
+A short interactive quiz based on today's session.
+</p>
+
+</div>
+
+<div class="benefit-card">
+
+<div class="icon">🎁</div>
+
+<h3>Exciting Rewards</h3>
+
+<p>
+Top 3 participants will receive exclusive prizes.
+</p>
+
+</div>
+
+<div class="benefit-card">
+
+<div class="icon">⚡</div>
+
+<h3>Instant Access</h3>
+
+<p>
+Complete registration and start immediately.
+</p>
+
+</div>
+
+<div class="benefit-card">
+
+<div class="icon">🌍</div>
+
+<h3>Global Opportunities</h3>
+
+<p>
+Discover study abroad possibilities while participating.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- TRUST SECTION -->
+
+<section style="padding:80px 0;">
+
+<div class="container">
+
+<h2 class="section-title">
+Trusted by Thousands of Students
+</h2>
+
+<p class="section-sub">
+Helping students explore international education opportunities for more than a decade.
+</p>
+
+<div class="trust-grid">
+
+<div class="trust-card">
+
+<h2>22,500+</h2>
+
+<p>Students Guided</p>
+
+</div>
+
+<div class="trust-card">
+
+<h2>15+</h2>
+
+<p>Countries</p>
+
+</div>
+
+<div class="trust-card">
+
+<h2>Since 2011</h2>
+
+<p>Years of Excellence</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- COUNTDOWN -->
+
+<section class="countdown-section">
+
+<div class="container">
+
+<div class="countdown-box">
+
+<h2>
+Challenge Registration Closing Soon
+</h2>
+
+<p>
+Complete your registration before the timer ends.
+</p>
+
+<div class="timer">
+
+<div class="time-box">
+
+<span id="hours">00</span>
+
+<small>Hours</small>
+
+</div>
+
+<div class="time-box">
+
+<span id="minutes">00</span>
+
+<small>Minutes</small>
+
+</div>
+
+<div class="time-box">
+
+<span id="seconds">00</span>
+
+<small>Seconds</small>
+
+</div>
+
+</div>
+
+<button class="primary" onclick="scrollToForm()">
+Register Now
+</button>
+
+</div>
+
+</div>
+
+</section>
+
 <style>
-/* FORM FIELDS */
-.field{
-  width:100%;
-  padding:18px;
-  margin:10px 0;
-  border:1px solid #e5e7eb;
-  border-radius:16px;
-  font-size:16px;
-  outline:none;
-  background:white;
+
+/**************
+BENEFITS
+**************/
+
+.benefits-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+gap:25px;
+
+margin-top:45px;
+
 }
 
-.field:focus{
-  border-color:var(--ivy-green);
-  box-shadow:0 0 0 4px rgba(11,139,68,.12);
+.benefit-card{
+
+background:#fff;
+
+padding:35px;
+
+border-radius:24px;
+
+text-align:center;
+
+box-shadow:var(--shadow);
+
+transition:.35s;
+
 }
 
-/* SUCCESS MODAL */
-.modal{
-  position:fixed;
-  inset:0;
-  background:rgba(0,0,0,.55);
-  display:none;
-  justify-content:center;
-  align-items:center;
-  z-index:9999;
-  padding:20px;
+.benefit-card:hover{
+
+transform:translateY(-8px);
+
 }
 
-.modal-card{
-  background:white;
-  padding:40px;
-  border-radius:28px;
-  max-width:500px;
-  width:100%;
-  text-align:center;
-  box-shadow:0 30px 70px rgba(0,0,0,.18);
-  animation:popup .35s ease;
+.icon{
+
+font-size:48px;
+
+margin-bottom:20px;
+
 }
 
-.modal-card h2{
-  color:var(--ivy-green);
-  margin-bottom:14px;
-  font-size:30px;
+.benefit-card h3{
+
+margin-bottom:12px;
+
+font-size:22px;
+
 }
 
-.modal-card p{
-  color:var(--muted);
-  line-height:1.7;
+.benefit-card p{
+
+color:var(--muted);
+
+line-height:1.7;
+
 }
 
-/* LOADER */
+/**************
+TRUST
+**************/
+
+.trust-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:22px;
+
+margin-top:50px;
+
+}
+
+.trust-card{
+
+background:white;
+
+padding:40px;
+
+border-radius:24px;
+
+text-align:center;
+
+box-shadow:var(--shadow);
+
+}
+
+.trust-card h2{
+
+font-size:42px;
+
+color:var(--green);
+
+margin-bottom:10px;
+
+}
+
+/**************
+COUNTDOWN
+**************/
+
+.countdown-section{
+
+padding:80px 0;
+
+}
+
+.countdown-box{
+
+background:linear-gradient(135deg,var(--green),var(--orange));
+
+color:white;
+
+padding:60px;
+
+border-radius:35px;
+
+text-align:center;
+
+}
+
+.countdown-box h2{
+
+font-size:42px;
+
+margin-bottom:15px;
+
+}
+
+.countdown-box p{
+
+opacity:.95;
+
+margin-bottom:35px;
+
+}
+
+.timer{
+
+display:flex;
+
+justify-content:center;
+
+gap:25px;
+
+margin-bottom:35px;
+
+flex-wrap:wrap;
+
+}
+
+.time-box{
+
+background:rgba(255,255,255,.15);
+
+padding:20px;
+
+border-radius:20px;
+
+width:110px;
+
+}
+
+.time-box span{
+
+display:block;
+
+font-size:36px;
+
+font-weight:800;
+
+}
+
+.time-box small{
+
+font-size:14px;
+
+}
+
+.countdown-box .primary{
+
+background:white;
+
+color:var(--green);
+
+}
+
+@media(max-width:768px){
+
+.countdown-box{
+
+padding:35px 20px;
+
+}
+
+.countdown-box h2{
+
+font-size:28px;
+
+}
+
+.time-box{
+
+width:90px;
+
+padding:15px;
+
+}
+
+.time-box span{
+
+font-size:28px;
+
+}
+
+}
+
+</style>
+
+  <!-- =========================
+PART 3 — LEAD CAPTURE SECTION
+Paste below Part 2
+========================== -->
+
+<section id="formSection" class="lead-section">
+
+<div class="container">
+
+<div class="lead-wrapper">
+
+<div class="lead-left">
+
+<span class="mini-badge">
+🚀 Limited Access
+</span>
+
+<h2>
+Unlock Your
+<span>Challenge Pass</span>
+</h2>
+
+<p>
+
+Complete your registration to access today's exclusive student challenge.
+
+Only registered participants will be redirected to the quiz.
+
+</p>
+
+<div class="feature-list">
+
+<div class="feature">
+✅ Free Registration
+</div>
+
+<div class="feature">
+🎯 Challenge Access
+</div>
+
+<div class="feature">
+🏆 Win Exciting Rewards
+</div>
+
+<div class="feature">
+🌍 Study Abroad Guidance
+</div>
+
+</div>
+
+</div>
+
+<div class="lead-right">
+
+<div class="form-card">
+
+<h3>
+Student Registration
+</h3>
+
+<p class="form-text">
+Fill all details correctly.
+</p>
+
+<form id="leadForm">
+
+<div class="row">
+
+<div class="input-box">
+
+<label>Full Name *</label>
+
+<input
+type="text"
+id="name"
+required>
+
+</div>
+
+<div class="input-box">
+
+<label>Phone Number *</label>
+
+<input
+type="tel"
+id="phone"
+required>
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-box">
+
+<label>Email Address *</label>
+
+<input
+type="email"
+id="email"
+required>
+
+</div>
+
+<div class="input-box">
+
+<label>College Name *</label>
+
+<input
+type="text"
+id="college"
+required>
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-box">
+
+<label>Course *</label>
+
+<input
+type="text"
+id="course"
+required>
+
+</div>
+
+<div class="input-box">
+
+<label>Current Year *</label>
+
+<select id="year" required>
+
+<option value="">
+Select
+</option>
+
+<option>
+1st Year
+</option>
+
+<option>
+2nd Year
+</option>
+
+<option>
+3rd Year
+</option>
+
+<option>
+Final Year
+</option>
+
+<option>
+Passout
+</option>
+
+</select>
+
+</div>
+
+</div>
+
+<div class="input-box">
+
+<label>City *</label>
+
+<input
+type="text"
+id="city"
+required>
+
+</div>
+
+<button
+class="submit-btn"
+type="submit">
+
+Unlock Challenge →
+
+</button>
+
+<div class="privacy-note">
+
+✅ <strong>Trusted by 22,500+ students since 2011.</strong><br>
+
+Your information is safe, secure, and kept confidential.
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- SUCCESS POPUP -->
+
+<div
+id="successPopup"
+class="popup">
+
+<div class="popup-card">
+
+<div class="loader"></div>
+
+<h2>
+
+Registration Successful 🎉
+
+</h2>
+
+<p>
+
+Preparing your challenge...
+
+</p>
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+<style>
+
+/**************
+LEAD SECTION
+**************/
+
+.lead-section{
+
+padding:90px 0;
+
+background:#ffffff;
+
+}
+
+.lead-wrapper{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:50px;
+
+align-items:center;
+
+}
+
+.mini-badge{
+
+display:inline-block;
+
+background:#eaf9ef;
+
+color:var(--green);
+
+padding:12px 18px;
+
+border-radius:40px;
+
+font-weight:700;
+
+margin-bottom:20px;
+
+}
+
+.lead-left h2{
+
+font-size:48px;
+
+margin-bottom:20px;
+
+line-height:1.2;
+
+}
+
+.lead-left span{
+
+color:var(--orange);
+
+}
+
+.lead-left p{
+
+font-size:18px;
+
+line-height:1.8;
+
+color:var(--muted);
+
+margin-bottom:30px;
+
+}
+
+.feature-list{
+
+display:grid;
+
+gap:15px;
+
+}
+
+.feature{
+
+background:#f8faf9;
+
+padding:16px;
+
+border-radius:14px;
+
+font-weight:600;
+
+}
+
+.form-card{
+
+background:white;
+
+padding:40px;
+
+border-radius:28px;
+
+box-shadow:var(--shadow);
+
+}
+
+.form-card h3{
+
+font-size:30px;
+
+margin-bottom:8px;
+
+}
+
+.form-text{
+
+margin-bottom:25px;
+
+color:var(--muted);
+
+}
+
+.row{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:15px;
+
+}
+
+.input-box{
+
+margin-bottom:18px;
+
+}
+
+.input-box label{
+
+display:block;
+
+margin-bottom:8px;
+
+font-weight:600;
+
+}
+
+.input-box input,
+.input-box select{
+
+width:100%;
+
+padding:16px;
+
+border-radius:14px;
+
+border:1px solid #d8d8d8;
+
+font-size:15px;
+
+outline:none;
+
+transition:.3s;
+
+}
+
+.input-box input:focus,
+.input-box select:focus{
+
+border-color:var(--green);
+
+box-shadow:0 0 0 4px rgba(11,139,68,.12);
+
+}
+
+.submit-btn{
+/* Privacy Note */
+
+.privacy-note{
+
+margin-top:18px;
+
+padding:16px;
+
+background:#f5fbf7;
+
+border:1px solid rgba(11,139,68,.12);
+
+border-radius:14px;
+
+font-size:13px;
+
+line-height:1.7;
+
+text-align:center;
+
+color:#6b7280;
+
+}
+
+.privacy-note strong{
+
+color:var(--green);
+
+font-weight:700;
+
+}
+
+@media(max-width:768px){
+
+.privacy-note{
+
+font-size:12px;
+
+padding:14px;
+
+}
+
+}
+width:100%;
+
+margin-top:15px;
+
+padding:18px;
+
+background:linear-gradient(135deg,var(--green),var(--orange));
+
+border:none;
+
+color:white;
+
+font-size:17px;
+
+font-weight:700;
+
+border-radius:16px;
+
+}
+
+.submit-btn:hover{
+
+transform:translateY(-3px);
+
+}
+
+/**************
+POPUP
+**************/
+
+.popup{
+
+position:fixed;
+
+inset:0;
+
+display:none;
+
+justify-content:center;
+
+align-items:center;
+
+background:rgba(0,0,0,.55);
+
+z-index:9999;
+
+}
+
+.popup-card{
+
+background:white;
+
+padding:45px;
+
+border-radius:26px;
+
+text-align:center;
+
+max-width:420px;
+
+width:92%;
+
+box-shadow:0 25px 60px rgba(0,0,0,.2);
+
+}
+
 .loader{
-  width:70px;
-  height:70px;
-  margin:0 auto 24px;
-  border:5px solid #eee;
-  border-top:5px solid var(--ivy-green);
-  border-radius:50%;
-  animation:spin 1s linear infinite;
+
+width:70px;
+
+height:70px;
+
+margin:auto;
+
+border-radius:50%;
+
+border:5px solid #eee;
+
+border-top:5px solid var(--green);
+
+animation:spin 1s linear infinite;
+
+margin-bottom:25px;
+
 }
 
 @keyframes spin{
-  100%{
-    transform:rotate(360deg);
-  }
+
+100%{
+
+transform:rotate(360deg);
+
 }
 
-@keyframes popup{
-  from{
-    opacity:0;
-    transform:scale(.85);
-  }
-  to{
-    opacity:1;
-    transform:scale(1);
-  }
 }
 
-/* MOBILE RESPONSIVE */
-@media (max-width: 992px){
-  .hero-grid{
-    grid-template-columns:1fr;
-    gap:30px;
-  }
+@media(max-width:900px){
 
-  .hero h1{
-    font-size:44px;
-  }
+.lead-wrapper{
+
+grid-template-columns:1fr;
+
 }
 
-@media (max-width: 768px){
+.lead-left{
 
-  .container{
-    width:94%;
-  }
+text-align:center;
 
-  .navbar{
-    position:static;
-  }
-
-  .nav-btn{
-    display:none;
-  }
-
-  .logo-box{
-    width:56px;
-    height:56px;
-  }
-
-  .brand-title{
-    font-size:16px;
-  }
-
-  .brand-sub{
-    font-size:11px;
-  }
-
-  .hero{
-    padding:30px 0;
-  }
-
-  .hero h1{
-    font-size:34px;
-    line-height:1.15;
-  }
-
-  .hero p{
-    font-size:15px;
-  }
-
-  .hero-cta{
-    flex-direction:column;
-  }
-
-  .primary-btn,
-  .secondary-btn{
-    width:100%;
-    padding:16px;
-  }
-
-  .reward-grid{
-    grid-template-columns:1fr;
-  }
-
-  .section-title{
-    font-size:28px;
-  }
-
-  .section-sub{
-    font-size:14px;
-  }
-
-  .modal-card{
-    padding:28px 20px;
-  }
-
-  .modal-card h2{
-    font-size:24px;
-  }
-
-  .modal-card p{
-    font-size:14px;
-  }
 }
+
+.row{
+
+grid-template-columns:1fr;
+
+}
+
+.lead-left h2{
+
+font-size:36px;
+
+}
+
+}
+
 </style>
 
+  <!-- ===========================================
+PART 4
+PASTE BEFORE </body>
+=========================================== -->
 
 <script>
-// Smooth scroll
+
+/* -----------------------------
+SMOOTH SCROLL
+------------------------------*/
+
 function scrollToForm(){
-  document.getElementById("formSection").scrollIntoView({
-    behavior:"smooth"
-  });
+
+document.getElementById("formSection").scrollIntoView({
+
+behavior:"smooth"
+
+});
+
 }
 
-// Form Submission
-const form = document.getElementById("leadForm");
-const modal = document.getElementById("successModal");
 
-form.addEventListener("submit", async function(e){
-  e.preventDefault();
+/* -----------------------------
+COUNTDOWN TIMER
+------------------------------*/
 
-  const fields = form.querySelectorAll(".field");
-  let valid = true;
+// Change this date whenever required
+const countdownDate = new Date("July 25, 2026 09:00:00").getTime();
 
-  fields.forEach(field=>{
-    if(!field.value.trim()){
-      field.style.border = "1px solid red";
-      valid = false;
-    }else{
-      field.style.border = "1px solid #e5e7eb";
-    }
-  });
+const timer = setInterval(function(){
 
-  if(!valid){
-    alert("Please fill all mandatory fields.");
-    return;
-  }
+const now = new Date().getTime();
 
-  const data = {
-    timestamp: new Date().toISOString(),
-    name: fields[0].value,
-    phone: fields[1].value,
-    email: fields[2].value,
-    college: fields[3].value,
-    course: fields[4].value,
-    year: fields[5].value,
-    city: fields[6].value,
-    campaign: "Ivy Student Challenge"
-  };
+const distance = countdownDate - now;
 
-  const btn = form.querySelector("button");
-  const originalText = btn.innerHTML;
+const hours = Math.floor((distance%(1000*60*60*24))/(1000*60*60));
 
-  btn.innerHTML = "Registering...";
-  btn.disabled = true;
+const minutes = Math.floor((distance%(1000*60*60))/(1000*60));
 
-  /*
-  REPLACE THIS WITH YOUR GOOGLE APPS SCRIPT URL
-  */
-  const SHEET_WEBHOOK =
-    "PASTE_GOOGLE_APPS_SCRIPT_URL_HERE";
+const seconds = Math.floor((distance%(1000*60))/1000);
 
-  try{
-    await fetch(SHEET_WEBHOOK,{
-      method:"POST",
-      mode:"no-cors",
-      headers:{
-        "Content-Type":"application/json"
-      },
-      body:JSON.stringify(data)
-    });
-  }catch(error){
-    console.log("Sheets integration pending.");
-  }
+if(document.getElementById("hours")){
 
-  modal.style.display = "flex";
+document.getElementById("hours").innerHTML=String(hours).padStart(2,"0");
 
-  setTimeout(()=>{
-    window.location.href = "https://kahoot.it/";
-  },3000);
+document.getElementById("minutes").innerHTML=String(minutes).padStart(2,"0");
+
+document.getElementById("seconds").innerHTML=String(seconds).padStart(2,"0");
+
+}
+
+if(distance<0){
+
+clearInterval(timer);
+
+document.getElementById("hours").innerHTML="00";
+
+document.getElementById("minutes").innerHTML="00";
+
+document.getElementById("seconds").innerHTML="00";
+
+}
+
+},1000);
+
+
+
+/* -----------------------------
+GOOGLE SHEETS
+------------------------------*/
+
+/*
+
+1. Create Google Apps Script
+
+2. Deploy as Web App
+
+3. Replace URL Below
+
+*/
+
+const SCRIPT_URL="PASTE_YOUR_GOOGLE_APPS_SCRIPT_URL_HERE";
+
+
+
+/* -----------------------------
+FORM SUBMISSION
+------------------------------*/
+
+const form=document.getElementById("leadForm");
+
+const popup=document.getElementById("successPopup");
+
+form.addEventListener("submit",async function(e){
+
+e.preventDefault();
+
+const btn=document.querySelector(".submit-btn");
+
+btn.disabled=true;
+
+btn.innerHTML="Registering...";
+
+const data={
+
+timestamp:new Date().toLocaleString(),
+
+name:document.getElementById("name").value,
+
+phone:document.getElementById("phone").value,
+
+email:document.getElementById("email").value,
+
+college:document.getElementById("college").value,
+
+course:document.getElementById("course").value,
+
+year:document.getElementById("year").value,
+
+city:document.getElementById("city").value,
+
+campaign:"Ivy Student Challenge"
+
+};
+
+try{
+
+await fetch(SCRIPT_URL,{
+
+method:"POST",
+
+mode:"no-cors",
+
+headers:{
+
+"Content-Type":"application/json"
+
+},
+
+body:JSON.stringify(data)
+
 });
+
+}catch(err){
+
+console.log(err);
+
+}
+
+popup.style.display="flex";
+
+setTimeout(()=>{
+
+window.location.href="https://kahoot.it/";
+
+},2500);
+
+});
+
+
+
+/* -----------------------------
+SMOOTH FADE ANIMATION
+------------------------------*/
+
+const observer=new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.animate([
+
+{
+
+opacity:0,
+
+transform:"translateY(40px)"
+
+},
+
+{
+
+opacity:1,
+
+transform:"translateY(0)"
+
+}
+
+],{
+
+duration:700,
+
+fill:"forwards"
+
+});
+
+}
+
+});
+
+});
+
+document.querySelectorAll("section").forEach(section=>{
+
+observer.observe(section);
+
+});
+
+
+
+/* -----------------------------
+COUNTRY HOVER EFFECT
+------------------------------*/
+
+document.querySelectorAll(".country").forEach(card=>{
+
+card.addEventListener("mouseenter",()=>{
+
+card.style.transform="translateY(-8px)";
+
+});
+
+card.addEventListener("mouseleave",()=>{
+
+card.style.transform="translateY(0px)";
+
+});
+
+});
+
+
+
+/* -----------------------------
+BUTTON RIPPLE EFFECT
+------------------------------*/
+
+document.querySelectorAll("button").forEach(button=>{
+
+button.addEventListener("click",function(e){
+
+const circle=document.createElement("span");
+
+const diameter=Math.max(button.clientWidth,button.clientHeight);
+
+circle.style.width=circle.style.height=`${diameter}px`;
+
+circle.style.left=`${e.clientX-button.offsetLeft-diameter/2}px`;
+
+circle.style.top=`${e.clientY-button.offsetTop-diameter/2}px`;
+
+circle.style.position="absolute";
+
+circle.style.background="rgba(255,255,255,.35)";
+
+circle.style.borderRadius="50%";
+
+circle.style.transform="scale(0)";
+
+circle.style.animation="ripple .6s linear";
+
+circle.style.pointerEvents="none";
+
+button.style.position="relative";
+
+button.style.overflow="hidden";
+
+button.appendChild(circle);
+
+setTimeout(()=>{
+
+circle.remove();
+
+},600);
+
+});
+
+});
+
 </script>
 
+<style>
+
+@keyframes ripple{
+
+to{
+
+transform:scale(4);
+
+opacity:0;
+
+}
+
+}
+
+</style>
+
 </body>
+
 </html>
