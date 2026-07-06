@@ -578,22 +578,57 @@ width:100%;
 grid-template-columns:1fr;
 
 }
-
 .country-row{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:24px;
+flex-wrap:wrap;
+margin-top:10px;
+}
 
-gap:25px;
-
+.country{
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+min-width:95px;
+transition:.3s ease;
 }
 
 .country .flag{
-
-font-size:42px;
-
+font-size:46px;
+margin-bottom:8px;
 }
 
 .country span{
-
 font-size:14px;
+font-weight:600;
+color:var(--green-dark);
+text-align:center;
+}
+
+.country:hover{
+transform:translateY(-5px);
+}
+
+@media(max-width:768px){
+
+.country-row{
+gap:18px;
+}
+
+.country{
+min-width:80px;
+}
+
+.country .flag{
+font-size:36px;
+}
+
+.country span{
+font-size:12px;
+}
 
 }
 
@@ -760,35 +795,68 @@ Unlock Challenge
 <div class="country-row">
 
 <div class="country">
-
 <div class="flag">🇦🇺</div>
-
 <span>Australia</span>
-
 </div>
 
 <div class="country">
-
 <div class="flag">🇺🇸</div>
-
-<span>America</span>
-
+<span>USA</span>
 </div>
 
 <div class="country">
-
-<div class="flag">🇪🇺</div>
-
-<span>Europe</span>
-
+<div class="flag">🇨🇦</div>
+<span>Canada</span>
 </div>
 
 <div class="country">
+<div class="flag">🇬🇧</div>
+<span>UK</span>
+</div>
 
+<div class="country">
+<div class="flag">🇮🇪</div>
+<span>Ireland</span>
+</div>
+
+<div class="country">
+<div class="flag">🇩🇪</div>
+<span>Germany</span>
+</div>
+
+<div class="country">
+<div class="flag">🇫🇷</div>
+<span>France</span>
+</div>
+
+<div class="country">
+<div class="flag">🇫🇮</div>
+<span>Finland</span>
+</div>
+
+<div class="country">
+<div class="flag">🇩🇰</div>
+<span>Denmark</span>
+</div>
+
+<div class="country">
+<div class="flag">🇸🇪</div>
+<span>Sweden</span>
+</div>
+
+<div class="country">
+<div class="flag">🇨🇭</div>
+<span>Switzerland</span>
+</div>
+
+<div class="country">
+<div class="flag">🇳🇿</div>
+<span>New Zealand</span>
+</div>
+
+<div class="country">
 <div class="flag">🌏</div>
-
 <span>Asia</span>
-
 </div>
 
 </div>
