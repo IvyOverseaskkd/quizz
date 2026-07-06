@@ -186,7 +186,78 @@ body{
   font-weight:800;
   margin-bottom:20px;
 }
+/* ==========================
+   STUDY DESTINATIONS
+========================== */
 
+.destination-grid{
+    margin-top:45px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:24px;
+}
+
+.destination-card{
+    background:#fff;
+    border-radius:24px;
+    padding:35px 25px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+    transition:.35s ease;
+    cursor:pointer;
+    border:2px solid transparent;
+}
+
+.destination-card:hover{
+    transform:translateY(-8px);
+    border-color:var(--ivy-green);
+    box-shadow:0 20px 45px rgba(11,139,68,.15);
+}
+
+.destination-flag{
+    font-size:60px;
+    margin-bottom:18px;
+}
+
+.destination-card h3{
+    font-size:24px;
+    font-weight:700;
+    color:var(--ivy-dark);
+    margin-bottom:10px;
+}
+
+.destination-card p{
+    color:var(--muted);
+    line-height:1.6;
+    font-size:15px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.destination-grid{
+grid-template-columns:repeat(2,1fr);
+gap:16px;
+}
+
+.destination-card{
+padding:24px 15px;
+}
+
+.destination-flag{
+font-size:46px;
+}
+
+.destination-card h3{
+font-size:18px;
+}
+
+.destination-card p{
+font-size:13px;
+}
+
+}
 .reward-grid{
   display:grid;
   grid-template-columns:repeat(3,1fr);
@@ -247,6 +318,46 @@ body{
     <button class="nav-btn" onclick="scrollToForm()">Join Challenge</button>
   </div>
 </nav>
+  <!-- STUDY DESTINATIONS -->
+<section style="padding:60px 0;background:#f9fcfa;">
+  <div class="container">
+
+    <h2 class="section-title">Explore Top Study Destinations</h2>
+
+    <p class="section-sub">
+      Choose from the world's most preferred study destinations and discover exciting opportunities for your future.
+    </p>
+
+    <div class="destination-grid">
+
+      <div class="destination-card">
+        <div class="destination-flag">🇦🇺</div>
+        <h3>Australia</h3>
+        <p>High Employability & PR Opportunities</p>
+      </div>
+
+      <div class="destination-card">
+        <div class="destination-flag">🇺🇸</div>
+        <h3>America</h3>
+        <p>Top Universities & Innovation</p>
+      </div>
+
+      <div class="destination-card">
+        <div class="destination-flag">🇪🇺</div>
+        <h3>Europe</h3>
+        <p>Affordable Tuition & Scholarships</p>
+      </div>
+
+      <div class="destination-card">
+        <div class="destination-flag">🌏</div>
+        <h3>Asia</h3>
+        <p>Growing Global Career Opportunities</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
 
 <!-- HERO -->
 <section class="hero">
